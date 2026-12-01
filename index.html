@@ -1697,6 +1697,19 @@ section{scroll-margin-top:96px}
  ]
 }
 </script>
+<!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=114807194', 'ym');
+
+    ym(114807194, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/114807194" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
 </head>
 <body>
 
@@ -3258,5 +3271,22 @@ document.querySelectorAll('.reveal').forEach((el, i) => {
 </script>
 
 
+
+<script>
+/* ===== цели Яндекс.Метрики ===== */
+(function(){
+  function goal(name){ try { if (window.ym) ym(114807194,'reachGoal',name); } catch(e){} }
+  // заявка отправлена (форма редиректит на ?sent=1)
+  if (location.search.indexOf('sent=1') !== -1) goal('form_sent');
+  // клики по телефону и мессенджерам
+  document.addEventListener('click', function(ev){
+    var a = ev.target.closest ? ev.target.closest('a') : null;
+    if (!a) return;
+    var href = a.getAttribute('href') || '';
+    if (href.indexOf('tel:') === 0) goal('phone_click');
+    else if (/t\.me|wa\.me|max\.ru|imo\.im/.test(href)) goal('messenger_click');
+  }, true);
+})();
+</script>
 </body>
 </html>

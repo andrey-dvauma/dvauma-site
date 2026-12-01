@@ -1620,15 +1620,7 @@ section{scroll-margin-top:96px}
 
 
 /* ===== светлая полоса во всю ширину под заголовком ===== */
-#can .head::before{
-  content:"";position:absolute;left:50%;transform:translateX(-50%);
-  width:100vw;top:-80px;bottom:-70px;z-index:-1;pointer-events:none;
-  background:linear-gradient(180deg,
-    rgba(255,251,240,0) 0%,
-    rgba(255,251,240,.97) 18%,
-    rgba(255,251,240,.97) 82%,
-    rgba(255,251,240,0) 100%);
-}
+
 #can .head .lead{margin-top:14px}
 
 
@@ -1643,6 +1635,19 @@ section{scroll-margin-top:96px}
 @media(max-width:560px){
   .steps{grid-template-columns:1fr}
   .steps .step:last-child{max-width:none}
+}
+
+
+/* ===== мягкая светлая полоса под заголовками всех светлых секций ===== */
+.sec:not(.sec--dark) .head{position:relative;isolation:isolate}
+.sec:not(.sec--dark) .head::before{
+  content:"";position:absolute;left:50%;transform:translateX(-50%);
+  width:100vw;top:-90px;bottom:-80px;z-index:-1;pointer-events:none;
+  background:linear-gradient(180deg,
+    rgba(255,251,240,0) 0%,
+    rgba(255,251,240,.97) 18%,
+    rgba(255,251,240,.97) 82%,
+    rgba(255,251,240,0) 100%);
 }
 
 </style>

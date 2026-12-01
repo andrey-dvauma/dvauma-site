@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+Disallow: /*?sent=
+Disallow: /*?v=
+Disallow: /*?k=
+
+# Яндекс
+Host: dvauma.ru
+
+Sitemap: https://dvauma.ru/sitemap.xml

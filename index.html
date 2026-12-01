@@ -1631,6 +1631,20 @@ section{scroll-margin-top:96px}
 }
 #can .head .lead{margin-top:14px}
 
+
+/* ===== пять шагов ===== */
+.steps{grid-template-columns:repeat(5,1fr);gap:14px}
+.step{padding:22px 14px}
+.step p{font-size:12.5px;line-height:1.5}
+@media(max-width:1020px){
+  .steps{grid-template-columns:repeat(2,1fr)}
+  .steps .step:last-child:nth-child(odd){grid-column:1/-1;max-width:340px;width:100%;margin:0 auto}
+}
+@media(max-width:560px){
+  .steps{grid-template-columns:1fr}
+  .steps .step:last-child{max-width:none}
+}
+
 </style>
 </head>
 <body>
@@ -1875,13 +1889,14 @@ section{scroll-margin-top:96px}
   <div class="wrap">
     <div class="head reveal">
       <div class="eyebrow">Как мы работаем</div>
-      <h2>Четыре шага — <em>без лишних слов</em></h2>
+      <h2>Пять шагов — <em>без лишних слов</em></h2>
     </div>
     <div class="steps">
       <div class="step reveal"><div class="step__n">01</div><h3>Идея</h3><p>Ты говоришь, что нужно — словами, без технических терминов.</p></div>
       <div class="step reveal"><div class="step__n">02</div><h3>План</h3><p>Я предлагаю вариант и срок. Если непонятно — спрашиваю.</p></div>
       <div class="step reveal"><div class="step__n">03</div><h3>Делаю</h3><p>Собираю и показываю: файл, скриншот или ссылку.</p></div>
       <div class="step reveal"><div class="step__n">04</div><h3>Правим</h3><p>Ты смотришь и говоришь, что не так. Пока не скажешь «готово».</p></div>
+      <div class="step reveal"><div class="step__n">05</div><h3>Результат</h3><p>Ты получаешь готовую работу: сайт, бота, документ или файл. Всё проверено — работает, с инструкцией.</p></div>
     </div>
     </div>
   </div>

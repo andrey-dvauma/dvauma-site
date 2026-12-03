@@ -1664,6 +1664,45 @@ section{scroll-margin-top:96px}
 .consent a{color:var(--bronze);text-decoration:underline}
 @media(max-width:640px){.faq__item summary{font-size:14.5px}.consent{font-size:12.5px}}
 
+
+/* ===== ИСПРАВЛЕНИЕ ШАПКИ: ВСЕ МЕССЕНДЖЕРЫ ВЛЕЗАЮТ ===== */
+@media (min-width:1025px){
+  .header .wrap{width:min(1720px,97vw)}
+  .header__in{display:flex;align-items:center;flex-wrap:nowrap;gap:clamp(8px,0.8vw,18px);min-height:72px;position:relative}
+  .header .nav{position:static!important;left:auto!important;top:auto!important;transform:none!important;display:flex;align-items:center;justify-content:center;gap:clamp(8px,0.85vw,18px);margin:0!important;flex:1 1 auto;min-width:0}
+  .header .nav a{font-size:clamp(10px,0.78vw,14px)!important;letter-spacing:.01em;padding:6px 0;white-space:nowrap}
+  .header__phone{margin-left:0!important;flex:0 0 auto;font-size:clamp(11px,0.9vw,16px)!important;gap:6px;white-space:nowrap}
+  .header__phone svg{width:clamp(14px,1vw,18px);height:clamp(14px,1vw,18px)}
+  .header .socials{display:flex!important;flex:0 0 auto;gap:clamp(4px,0.35vw,8px);margin-left:4px}
+  .header .social{width:clamp(26px,2vw,36px)!important;height:clamp(26px,2vw,36px)!important;flex:0 0 clamp(26px,2vw,36px)!important}
+  .header .social svg{width:clamp(13px,1.05vw,18px)!important;height:clamp(13px,1.05vw,18px)!important}
+  .header .lang-widget{flex:0 0 auto}
+  .lang-btn{padding:6px 10px;font-size:12px}
+  .header .logo{flex:0 0 auto}
+  .header .logo b{font-size:clamp(15px,1.15vw,20px)}
+  .header .logo span span{font-size:clamp(7px,0.6vw,10px)}
+}
+@media (min-width:1025px) and (max-width:1420px){
+  .header .wrap{width:98vw}
+  .header__in{gap:8px}
+  .header .nav{gap:8px}
+  .header .nav a{font-size:10px!important;letter-spacing:0}
+  .header .social{width:27px!important;height:27px!important;flex:0 0 27px!important}
+  .header .social svg{width:14px!important;height:14px!important}
+  .header__phone{font-size:11px!important}
+  .header__phone svg{width:13px;height:13px}
+  .lang-btn{padding:5px 8px;font-size:11px}
+  .header .logo b{font-size:15px}
+}
+@media (min-width:1025px) and (max-width:1160px){
+  .header .nav a{font-size:9px!important}
+  .header .social{width:25px!important;height:25px!important;flex:0 0 25px!important}
+  .header .social svg{width:13px!important;height:13px!important}
+  .header__phone{font-size:10px!important}
+  .header .logo b{font-size:14px}
+  .header .logo span span{font-size:7px}
+}
+
 </style>
   <!-- Значки, PWA и расширенные мета -->
   <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png">

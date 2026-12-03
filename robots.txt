@@ -3,6 +3,7 @@ Allow: /
 Disallow: /*?sent=
 Disallow: /*?v=
 Disallow: /*?k=
+Disallow: /404.html
 
 # Яндекс
 Host: dvauma.ru
